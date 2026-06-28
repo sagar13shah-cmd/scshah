@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Siddharth C. Shah | Advocate</title>
+    <meta name="description" content="Contact Siddharth C. Shah, Advocate. Office address, phone numbers, and appointment details for Valsad, Gujarat.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <h1>Siddharth C. Shah</h1>
+                <span>Advocate</span>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="consumer-protection.html">Consumer Protection</a>
+                <a href="motor-accident.html">Motor Accident Claims</a>
+                <a href="documentation.html">Documentation</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">&#9776;</div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h2>Contact</h2>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <h3>Office Details</h3>
+
+                    <div class="contact-detail">
+                        <span class="contact-icon">&#128205;</span>
+                        <div>
+                            <h4>Address</h4>
+                            <p>203, Iconic Building,<br>
+                            Kachari Road,<br>
+                            Near Taluka Panchayat,<br>
+                            Valsad, Gujarat, India<br>
+                            PIN: 396001</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span class="contact-icon">&#128222;</span>
+                        <div>
+                            <h4>Telephone</h4>
+                            <p>+91-94261-24389<br>
+                            +91-63590-99666</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span class="contact-icon">&#128336;</span>
+                        <div>
+                            <h4>Office Hours</h4>
+                            <p>Monday to Saturday<br>
+                            10:00 AM &mdash; 6:00 PM<br>
+                            <em>Sunday: Closed</em></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span class="contact-icon">&#127758;</span>
+                        <div>
+                            <h4>Languages</h4>
+                            <p>English, Hindi, Gujarati</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <h3>Appointment Policy</h3>
+                    <div class="appointment-notice">
+                        <p><strong>Meetings are conducted by prior appointment only.</strong></p>
+                        <p>To schedule a consultation, please contact the office via telephone or email. Please note that the Advocate does not provide legal advice via email or telephone. In-person consultations are required for a proper understanding of the matter.</p>
+                    </div>
+
+                    <h3>Send an Inquiry</h3>
+                    <p class="form-note">This form is for scheduling appointments only. No legal advice will be provided through this form.</p>
+
+                    <form id="contactForm" onsubmit="return handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Contact Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="matter">Nature of Matter *</label>
+                            <select id="matter" name="matter" required>
+                                <option value="">Select</option>
+                                <option value="consumer">Consumer Protection</option>
+                                <option value="motor-accident">Motor Accident Claim</option>
+                                <option value="documentation">Legal Documentation</option>
+                                <option value="civil">Civil Matter</option>
+                                <option value="criminal">Criminal Matter (NI Act 138)</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Brief Description (Optional)</label>
+                            <textarea id="message" name="message" rows="3" placeholder="Please provide a brief description of your matter."></textarea>
+                        </div>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="disclaimer-check" name="disclaimer" required>
+                            <label for="disclaimer-check">I acknowledge that submitting this form does not create a lawyer-client relationship and that no legal advice will be provided via email or telephone.</label>
+                        </div>
+                        <button type="submit" class="btn-submit">Request Appointment</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="map-section">
+                <h3>Office Location</h3>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3742.5!2d72.92!3d20.61!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be0c0c0c0c0c0c0%3A0x0!2sIconic+Building%2C+Kachari+Road%2C+Valsad!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <p class="map-note"><strong>Nearest Landmark:</strong> Near Taluka Panchayat, Kachari Road, Valsad</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <h3>Siddharth C. Shah</h3>
+                    <p>Advocate | Bar Council of Gujarat</p>
+                    <p>Enrollment No.: G/1816/2009</p>
+                </div>
+                <div class="footer-right">
+                    <p>&copy; 2026 Siddharth C. Shah. All rights reserved.</p>
+                    <p class="footer-disclaimer">This website contains only basic information about the Advocate as permitted under the 2008 Resolution of the Bar Council of India. The information provided does not constitute legal advice and does not create a lawyer-client relationship. In accordance with Rule 36, Chapter II, Part VI of the Bar Council of India Rules, the Advocate does not solicit work or advertise, either directly or indirectly.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
